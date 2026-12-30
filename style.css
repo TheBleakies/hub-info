@@ -1,0 +1,19 @@
+@font-face { font-family: "Chango"; src: url("fonts/chango-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+
+:root { color-scheme: dark; --violet: #d1a9ff; --paper: #131020; --ink: #efeaf8; --soft: #aaa2c0; --line: #332c4c; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 "Atkinson Hyperlegible Next", "Segoe UI", system-ui, sans-serif; }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; padding-block: 28px; border-bottom: 1px solid var(--line); }
+header p { margin: 0; font-family: "Chango", "Arial Black", sans-serif; font-size: 20px; color: var(--violet); }
+nav { display: flex; gap: 20px; }
+main { padding-block: 40px; }
+h1 { margin: 0 0 16px; font-size: 38px; line-height: 1.15; }
+h2 { margin: 36px 0 8px; font-size: 23px; }
+p, ul { margin: 0 0 14px; }
+li { margin-bottom: 6px; }
+a { color: var(--violet); }
+a:focus-visible { outline: 2px solid var(--violet); outline-offset: 3px; }
+.date, footer { color: var(--soft); }
+footer { padding-block: 24px 48px; border-top: 1px solid var(--line); font-size: 16px; }
